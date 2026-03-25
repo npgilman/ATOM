@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>cc67ff41-055c-403f-a8e0-824f1295b930</UUID>
+  <Metadata>
+    <Name>Create Account and Verify Replication</Name>
+    <FileName>Create Account and Verify Replication.xml</FileName>
+    <Description>Create &lt;month&gt; PM Testing user, add to dev_users, confirm exists for both DC01 and DC02, delete last month’s user.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:34:45.2174835-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Create and Verify</Name>
+      <AccountID>294ceb59-eca5-4940-a0bf-7908417b3b5b</AccountID>
+      <ResourceID>bca2d57b-1a36-4121-9cda-adffafb56d6c</ResourceID>
+      <Action>CreateAcctVerifyAutomation.ps1</Action>
+      <ActionDescription>Create &lt;month&gt; PM Testing user, add to dev_users, confirm exists for both DC01 and DC02, delete last month’s user.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

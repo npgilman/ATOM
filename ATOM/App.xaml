@@ -1,0 +1,36 @@
+﻿<Application x:Class="ATOM.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ATOM"
+             StartupUri="/views/HomePage/HomePage.xaml">
+	<Application.Resources>
+		<ResourceDictionary>
+			<!-- Global cursor styles -->
+			<Style TargetType="Button">
+				<Setter Property="Cursor" Value="Hand"/>
+			</Style>
+			<Style TargetType="Expander">
+				<Setter Property="Cursor" Value="Hand"/>
+			</Style>
+
+			<!-- Merged resource dictionaries -->
+			<ResourceDictionary.MergedDictionaries>
+				<ResourceDictionary Source="Theme\DefaultButtonTheme.xaml" />
+				<ResourceDictionary Source="Theme\ReportButtonTheme.xaml" />
+				<ResourceDictionary Source="Theme\ExpanderTheme.xaml" />
+				<ResourceDictionary Source="Theme\CheckBoxStyle.xaml" />
+				<ResourceDictionary Source="Theme\DeleteButtonTheme.xaml" />
+                <ResourceDictionary Source="Theme\DeleteButtonTheme2.xaml" />
+                <ResourceDictionary Source="Theme\RedDeleteButtonTheme.xaml" />
+                <ResourceDictionary Source="Theme\CloseButtonTheme.xaml" />
+                <ResourceDictionary Source="Theme\ConfirmButtonTheme.xaml" />
+                <ResourceDictionary Source="Theme\BackButtonTheme.xaml" />
+				<ResourceDictionary Source="Theme\CreateButtonTheme.xaml" />
+                <ResourceDictionary Source="Theme\ComboBoxTheme.xaml" />
+                <ResourceDictionary Source="Theme\DeleteButtonTheme3.xaml" />
+                <ResourceDictionary Source="Theme\ScrollBarTheme.xaml" />
+				<ResourceDictionary Source="Theme\SelectFileTheme.xaml"/>
+			</ResourceDictionary.MergedDictionaries>
+		</ResourceDictionary>
+	</Application.Resources>
+</Application>

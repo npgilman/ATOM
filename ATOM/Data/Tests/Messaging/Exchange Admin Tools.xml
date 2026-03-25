@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>3aa0437e-27c6-4ebe-afe3-b9fe6c2e08c5</UUID>
+  <Metadata>
+    <Name>Exchange Admin Tools</Name>
+    <FileName>Exchange Admin Tools.xml</FileName>
+    <Description>Remote to EX01.dev.rtx.ippd, open Exchange Administrative Center, login, navigate to Databases, check Mounted status for Active on Server column of EX02, logout, close window, disconnect.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:35:44.7190538-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Admin</Name>
+      <AccountID>88182d9b-d9b1-4492-b286-2ea13fadf43f</AccountID>
+      <ResourceID>f9dcf8a7-bedd-4266-8f09-f2ef081a08a4</ResourceID>
+      <Action>ExchangeAdminAutomation.ps1</Action>
+      <ActionDescription>Remote to EX01.dev.rtx.ippd, open Exchange Administrative Center, login, navigate to Databases, check Mounted status for Active on Server column of EX02, logout, close window, disconnect.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

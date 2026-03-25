@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>4bc4d223-9562-40ae-95b7-7096cc56f519</UUID>
+  <Metadata>
+    <Name>Read and Delivery Receipts</Name>
+    <FileName>Read and Delivery Receipts.xml</FileName>
+    <Description>Turn read and delivery receipts on, send email, read email, confirm read and delivery receipts received, reset receipt preferences to how user had them before.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:37:15.6660884-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Receipts Script</Name>
+      <AccountID>b6b23d84-0816-495f-bbf1-4c24f2224bf2</AccountID>
+      <ResourceID>8532397a-f1e8-44c7-a042-5e89fb6db679</ResourceID>
+      <Action>ReceiptsAutomation.ps1</Action>
+      <ActionDescription>Turn read and delivery receipts on, send email, read email, confirm read and delivery receipts received, reset receipt preferences to how user had them before.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

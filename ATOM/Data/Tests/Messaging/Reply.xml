@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>8b373083-8f0f-4af8-9015-9a0e847488f8</UUID>
+  <Metadata>
+    <Name>Reply</Name>
+    <FileName>Reply.xml</FileName>
+    <Description>Reply all to email from inbox, creating email to reply to if it does not already exist, verify received. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:37:30.6510841-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Reply Script</Name>
+      <AccountID>6c283aea-f6e3-49b6-ac3b-8a5fb9864295</AccountID>
+      <ResourceID>cc6c6407-e316-4d77-af2f-a1434967e275</ResourceID>
+      <Action>ReplyAutomation.ps1</Action>
+      <ActionDescription>Reply all to email from inbox, creating email to reply to if it does not already exist, verify received.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

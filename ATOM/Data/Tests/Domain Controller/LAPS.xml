@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>04c21933-1e23-49c6-b34f-a1a0d1f96f47</UUID>
+  <Metadata>
+    <Name>LAPS</Name>
+    <FileName>LAPS.xml</FileName>
+    <Description>Using VWK02: Confirm msLAPS-EncryptedPassword exists, confirm encryption (in byte array), get plaintext LAPS password, login to vCenter and connect to VWK02, login with ufadmin and plaintext password, confirm successful login, logout of VWK02, login with base user, logout, disconnect, and close.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:35:00.0294022-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>LAPS</Name>
+      <AccountID>b79bf490-7c25-4eb2-8edf-ab9131870736</AccountID>
+      <ResourceID>3c9e5a87-3455-4938-9ced-759682588eb2</ResourceID>
+      <Action>LAPSAutomation.ps1</Action>
+      <ActionDescription>Using VWK02: Confirm msLAPS-EncryptedPassword exists, confirm encryption (in byte array), get plaintext LAPS password, login to vCenter and connect to VWK02, login with ufadmin and plaintext password, confirm successful login, logout of VWK02, login with base user, logout, disconnect, and close.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

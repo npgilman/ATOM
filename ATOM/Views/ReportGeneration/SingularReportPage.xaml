@@ -1,0 +1,33 @@
+﻿<Window x:Class="ATOM.Views.ReportGeneration.SingularReportPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:ATOM.Views.ReportGeneration"
+      xmlns:reportgeneration="clr-namespace:ATOM.Views.ReportGeneration"
+      mc:Ignorable="d" 
+      Title="ATOM | Report History" MinHeight="500" MinWidth="1120" Background="#2E2C2C" WindowState="Maximized">
+
+    <Grid>
+        <!-- Defining grid layout -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height=".15*" MinHeight="160"/>
+            <RowDefinition Height=".85*"/>
+        </Grid.RowDefinitions>
+
+        <Grid Grid.Row="0">
+            <Button Content="Back" 
+                HorizontalAlignment="Left" 
+                Margin="50,98,0,0" 
+                VerticalAlignment="Top" 
+                Height="56" 
+                Width="104"
+                Background="#FF252525"
+                Style="{StaticResource BackButtonTheme}"
+                Click="BackClicked"/>
+        </Grid>
+
+        <reportgeneration:SingularReportHistory DataContext="{Binding}" Grid.Row="1" Padding="25"/>
+
+    </Grid>
+</Window>

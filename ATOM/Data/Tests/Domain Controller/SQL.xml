@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>c09438fc-a3a5-4b83-b06d-5c819e5ed751</UUID>
+  <Metadata>
+    <Name>SQL</Name>
+    <FileName>SQL.xml</FileName>
+    <Description>Connect to FS01\SQLEXPRESS, query master database, print how many lines returned in query, disconnect.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:35:20.2489202-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>SQL</Name>
+      <AccountID>b6675762-b027-4670-b381-ee30a92b3fa9</AccountID>
+      <ResourceID>5706aa30-b27b-4fae-ae83-6c37bc445ad5</ResourceID>
+      <Action>SQLAutomation.ps1</Action>
+      <ActionDescription>Connect to FS01\SQLEXPRESS, query master database, print how many lines returned in query, disconnect.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

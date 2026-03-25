@@ -1,0 +1,48 @@
+﻿<Window x:Class="ATOM.HomePage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ATOM"
+        xmlns:homepage="clr-namespace:ATOM.Views.HomePage"
+		xmlns:theme="clr-namespace:ATOM.Theme"
+        mc:Ignorable="d"
+        Title="ATOM | Home" MinHeight="500" MinWidth="1120" Background="#2E2C2C"
+        WindowState="Maximized"
+        >
+	
+	
+    <Grid>
+        <!-- Defining grid layout -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height=".1*" MinHeight="70"/>
+            <RowDefinition Height=".12*" MinHeight="100"/>
+            <RowDefinition Height=".78*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Test Tabs Row (first row) -->
+        <ContentControl x:Name="TestTabsControl" Grid.Row="0"/>
+
+        <!-- Test Interaction Row (second row) -->
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width=".4*"/>
+                <ColumnDefinition Width=".6*"/>
+            </Grid.ColumnDefinitions>
+
+			<ContentControl x:Name="CreateDeleteTestControl" Grid.Column="0"/>
+			<ContentControl x:Name="TestControlButtons" Grid.Column="1"/>
+        </Grid>
+
+        <!-- Test List and Test Results Row (third row) -->
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width=".4*"/>
+                <ColumnDefinition Width=".6*"/>
+            </Grid.ColumnDefinitions>
+
+            <ContentControl x:Name="ListOfTestsControl" Grid.Column="0"/>
+            <homepage:TestResultOverview Grid.Column="1" Padding="25"/>
+        </Grid>
+    </Grid>
+</Window>

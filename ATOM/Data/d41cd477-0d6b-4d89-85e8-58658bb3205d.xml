@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<ReportData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ReportID>d41cd477-0d6b-4d89-85e8-58658bb3205d</ReportID>
+  <NumberOfTests>1</NumberOfTests>
+  <NumberOfPasses>1</NumberOfPasses>
+  <NumberOfFailures>0</NumberOfFailures>
+  <Duration>23291</Duration>
+  <TestResults>
+    <TestData>
+      <TestID>11adf377-bd3a-40ba-acb4-fe547dda5e5d</TestID>
+      <Name>Notepad</Name>
+      <Description>Open Notepad, type PM Testing &lt;mmm&gt;, save as .txt, close Notepad. </Description>
+      <Duration>23216</Duration>
+      <Success>true</Success>
+      <StartTime>2025-04-21T10:33:39.0875207-07:00</StartTime>
+      <StepResults>
+        <StepData>
+          <Action>NotepadAutomation.ps1</Action>
+          <OutputLogs>Found visible window: Notepad
+Notepad active.
+File already exists. Replacing...
+Notepad file removal successful.
+PM Testing Apr.txt &amp; save dialog
+Notepad file saved successfully.
+</OutputLogs>
+          <ErrorLogs />
+          <Success>true</Success>
+        </StepData>
+      </StepResults>
+    </TestData>
+  </TestResults>
+</ReportData>

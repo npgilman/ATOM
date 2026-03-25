@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>97f1dce7-9e8b-4d75-a9d6-2ea7e48fd698</UUID>
+  <Metadata>
+    <Name>Access</Name>
+    <FileName>Access.xml</FileName>
+    <Description>Open Access, create .accdb database, type PM &lt;tab&gt; Testing &lt;tab&gt;&lt;mmm&gt; &lt;tab&gt;, save, close Access. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:31:28.6503513-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Access Script</Name>
+      <AccountID>d2e9ef53-4de8-41c0-903f-b29b7cc1c36f</AccountID>
+      <ResourceID>73a1100f-5ccd-434a-9ac7-869e8f0d0733</ResourceID>
+      <Action>AccessAutomation.ps1</Action>
+      <ActionDescription>Open Access, create .accdb database, type PM &lt;tab&gt; Testing &lt;tab&gt;&lt;mmm&gt; &lt;tab&gt;, save, close Access. </ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

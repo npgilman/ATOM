@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>7d9070df-0524-45eb-aa7a-d24beba97e19</UUID>
+  <Metadata>
+    <Name>Out of Office Reply</Name>
+    <FileName>Out of Office Reply.xml</FileName>
+    <Description>Turn automatic replies on, add messages for inside and outside organization, send email, verify Out of Office reply received.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:36:35.5537462-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Auto Replies</Name>
+      <AccountID>1a3d584a-c9a2-416f-a4e7-54f198b613bb</AccountID>
+      <ResourceID>6ca94d4b-3550-4496-ba23-bc9b8bf69579</ResourceID>
+      <Action>AutomaticRepliesAutomation.ps1</Action>
+      <ActionDescription>Turn automatic replies on, add messages for inside and outside organization, send email, verify Out of Office reply received.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

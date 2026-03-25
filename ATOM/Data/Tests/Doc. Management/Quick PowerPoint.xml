@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>c801e0da-3d7a-4e93-a7b2-99a3b5c87115</UUID>
+  <Metadata>
+    <Name>Quick PowerPoint</Name>
+    <FileName>Quick PowerPoint.xml</FileName>
+    <Description>Run PowerPoint test quicker and in background.</Description>
+    <VersionNumber>1</VersionNumber>
+    <DateCreated>2025-04-21T10:40:59.1873447-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>BG PPT</Name>
+      <AccountID>1c8dc795-9602-4f72-bf1f-f64113067964</AccountID>
+      <ResourceID>28249691-84bb-4d98-b98d-569855230ffd</ResourceID>
+      <Action>PowerPointAutomationBG.ps1</Action>
+      <ActionDescription>Describe the step action</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

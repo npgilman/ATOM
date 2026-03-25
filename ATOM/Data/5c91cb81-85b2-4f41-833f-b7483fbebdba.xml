@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<ReportData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ReportID>5c91cb81-85b2-4f41-833f-b7483fbebdba</ReportID>
+  <NumberOfTests>1</NumberOfTests>
+  <NumberOfPasses>0</NumberOfPasses>
+  <NumberOfFailures>1</NumberOfFailures>
+  <Duration>38534</Duration>
+  <TestResults>
+    <TestData>
+      <TestID>04c21933-1e23-49c6-b34f-a1a0d1f96f47</TestID>
+      <Name>LAPS</Name>
+      <Description>Using VWK02: Confirm msLAPS-EncryptedPassword exists, confirm encryption (in byte array), get plaintext LAPS password, login to vCenter and connect to VWK02, login with ufadmin and plaintext password, confirm successful login, logout of VWK02, login with base user, logout, disconnect, and close.</Description>
+      <Duration>38529</Duration>
+      <Success>false</Success>
+      <StartTime>2025-04-21T10:55:31.1426051-07:00</StartTime>
+      <StepResults>
+        <StepData>
+          <Action>LAPSAutomation.ps1</Action>
+          <OutputLogs>msLAPS-EncryptedPassword is present.
+The password is encrypted (stored as byte array).
+password is frI9&amp;0;17i#06i
+Found visible VMRC window: VMware Remote Console
+VMRC active.
+VMRC detected, signing in...
+Waiting for VM to load...
+Error found!
+</OutputLogs>
+          <ErrorLogs>P:\ATOM\Team-11\ATOM\Data\Scripts\LAPSAutomation.ps1 : VM did not load within 15 seconds.
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,LAPSAutomation.ps1
+ 
+</ErrorLogs>
+          <Success>false</Success>
+        </StepData>
+      </StepResults>
+    </TestData>
+  </TestResults>
+</ReportData>

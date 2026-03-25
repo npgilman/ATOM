@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>f4ae0431-d641-43ac-9fe6-4e9f1101952b</UUID>
+  <Metadata>
+    <Name>Forward</Name>
+    <FileName>Forward.xml</FileName>
+    <Description>Forward email from inbox, creating email to forward if it does not already exist, verify received.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:36:21.6645926-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Forward Script</Name>
+      <AccountID>1562f29e-99c9-4026-96f6-3a8fe35b4d08</AccountID>
+      <ResourceID>816b7df4-14bd-469c-aa94-187c98ab919b</ResourceID>
+      <Action>ForwardAutomation.ps1</Action>
+      <ActionDescription>Forward email from inbox, creating email to forward if it does not already exist, verify received.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

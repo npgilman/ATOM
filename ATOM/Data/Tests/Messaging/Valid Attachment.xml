@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>ad6a2a3c-5b49-4f6b-a14e-0f5671a9d6bb</UUID>
+  <Metadata>
+    <Name>Valid Attachment</Name>
+    <FileName>Valid Attachment.xml</FileName>
+    <Description>Create email and add attachment, send email, confirm email received. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:37:44.7564881-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Valid Attach Script</Name>
+      <AccountID>d0fff600-be79-48e4-8132-e03c098d26d2</AccountID>
+      <ResourceID>a653d9a2-1271-44d2-806c-289c6f6c5bde</ResourceID>
+      <Action>ValidAttachmentAutomation.ps1</Action>
+      <ActionDescription>Create email and add attachment, send email, confirm email received.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

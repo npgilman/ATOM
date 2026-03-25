@@ -1,0 +1,62 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Define Styles for the Button -->
+    <Style x:Key="SelectFileTheme" TargetType="Button">
+        <Setter Property="Background" Value="#555355" />
+        <Setter Property="Foreground" Value="White" />
+        <Setter Property="FontFamily" Value="Segoe UI" />
+        <Setter Property="FontSize" Value="16" />
+        <Setter Property="Padding" Value="15,0,15,0" />
+        <Setter Property="BorderBrush" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Grid>
+                        <!-- Background with Drop Shadow -->
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="20"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                Padding="{TemplateBinding Padding}">
+
+							<Border.Effect>
+								<DropShadowEffect Color="Black" Direction="270" ShadowDepth="4" BlurRadius="6" Opacity="0.18"/>
+							</Border.Effect>
+                        </Border>
+
+                        <!-- Content Grid -->
+                        <Grid HorizontalAlignment="Stretch" VerticalAlignment="Center">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <!-- Text takes available space -->
+                                <ColumnDefinition Width="Auto" />
+                                <!-- Icon takes only needed space -->
+                            </Grid.ColumnDefinitions>
+
+                            <!-- Text (Left-Aligned) -->
+                            <TextBlock Text="{TemplateBinding Content}"
+                                   Foreground="{TemplateBinding Foreground}"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"
+                                   Margin="15,0,0,0"/>
+
+                            <!-- Icon (Right-Aligned) -->
+                            <Image Source="pack://application:,,,/Resources/Icons/attachFile_icon.png"
+                               Width="20" Height="20" 
+                               Margin="10,0,15,0" 
+                               HorizontalAlignment="Right" 
+                               Grid.Column="1"/>
+                        </Grid>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+        <Setter Property="HorizontalAlignment" Value="Center" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+</ResourceDictionary>

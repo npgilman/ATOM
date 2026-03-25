@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>c0f3554d-805c-4882-84a4-97f6978f3ca5</UUID>
+  <Metadata>
+    <Name>PowerPoint</Name>
+    <FileName>PowerPoint.xml</FileName>
+    <Description>Open PowerPoint, type PM Testing &lt;mmm&gt;, save as .pptx, save as .pdf, close PowerPoint. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:33:08.5870367-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run PPT Script</Name>
+      <AccountID>ea846187-8dae-47da-8842-f5d6e844ecbf</AccountID>
+      <ResourceID>7f14173f-817b-4858-8d03-a4f893518ca6</ResourceID>
+      <Action>PowerPointAutomation.ps1</Action>
+      <ActionDescription>Open PowerPoint, type PM Testing &lt;mmm&gt;, save as .pptx, save as .pdf, close PowerPoint. </ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

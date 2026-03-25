@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>37089145-38bb-4433-9798-0ce72dd29679</UUID>
+  <Metadata>
+    <Name>Word</Name>
+    <FileName>Word.xml</FileName>
+    <Description>Open Word, type PM Testing &lt;mmm&gt;, save as .docx, save as .pdf, save as .rtf, close Word. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:33:22.758329-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Word script</Name>
+      <AccountID>967fbbd5-ad44-4f64-bd89-014b998d4689</AccountID>
+      <ResourceID>37224d07-0633-4bd7-9d52-af5af99bf3ea</ResourceID>
+      <Action>WordAutomation.ps1</Action>
+      <ActionDescription>Open Word, type PM Testing &lt;mmm&gt;, save as .docx, save as .pdf, save as .rtf, close Word. </ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

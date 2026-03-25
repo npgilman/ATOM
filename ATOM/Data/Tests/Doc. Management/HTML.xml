@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>4526c380-a4b7-4483-ac14-b4bd2e3bfa8b</UUID>
+  <Metadata>
+    <Name>HTML</Name>
+    <FileName>HTML.xml</FileName>
+    <Description>Open Edge, save page as .html, close Edge. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:32:35.2179323-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run HTML Script</Name>
+      <AccountID>c0f07378-93c6-4ade-b863-98a4fa2aa2b5</AccountID>
+      <ResourceID>4b012415-17d3-44b8-ab9a-b85df99c42b9</ResourceID>
+      <Action>HTMLAutomation.ps1</Action>
+      <ActionDescription>Open Edge, save page as .html, close Edge. </ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

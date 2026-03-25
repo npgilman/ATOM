@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <UUID>392daf26-8d71-4193-aa68-838bd9d4a86a</UUID>
+  <Metadata>
+    <VersionNumber>0</VersionNumber>
+    <DateCreated>0001-01-01T00:00:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure />
+</TestCase>

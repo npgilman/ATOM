@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>1cc144ed-b59d-43c0-8570-929659aa8a16</UUID>
+  <Metadata>
+    <Name>SWISS</Name>
+    <FileName>SWISS.xml</FileName>
+    <Description>Launch in Edge, confirm page loaded, close Edge, launch in Firefox, confirm page loaded, close Firefox.</Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:38:22.6759571-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>SWISS</Name>
+      <AccountID>14b35dee-685b-4743-898c-867e9d9d37ed</AccountID>
+      <ResourceID>0f87b6b2-f1e6-474f-aa82-ccfdd13541ea</ResourceID>
+      <Action>SWISSAutomation.ps1</Action>
+      <ActionDescription>Launch in Edge, confirm page loaded, close Edge, launch in Firefox, confirm page loaded, close Firefox.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

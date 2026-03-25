@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>71e5c80f-fcf6-415d-90a9-f083bf531762</UUID>
+  <Metadata>
+    <Name>Remote Desktop Automation</Name>
+    <FileName>Remote Desktop Automation.xml</FileName>
+    <Description>Launch EX01.dev.rtx.ippd with Tier 4 credentials, confirm successful login, disconnect. </Description>
+    <VersionNumber>3</VersionNumber>
+    <DateCreated>2025-04-21T10:38:05.6000093-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Remote Desktop</Name>
+      <AccountID>e3dbdf2d-df6d-4fca-83f7-8ce3b78de5dd</AccountID>
+      <ResourceID>47af9cf9-688c-48dc-8024-2ef217ea0a3d</ResourceID>
+      <Action>RemoteDesktopAutomation.ps1</Action>
+      <ActionDescription>Launch EX01.dev.rtx.ippd with Tier 4 credentials, confirm successful login, disconnect. </ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

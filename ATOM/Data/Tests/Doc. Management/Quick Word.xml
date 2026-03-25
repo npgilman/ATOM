@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>3f7d4ec2-da4c-449b-86a1-f3b48dd5097b</UUID>
+  <Metadata>
+    <Name>Quick Word</Name>
+    <FileName>Quick Word.xml</FileName>
+    <Description>Run Word test quicker and in background.</Description>
+    <VersionNumber>1</VersionNumber>
+    <DateCreated>2025-04-21T10:40:24.6266338-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>BG Word</Name>
+      <AccountID>8ebd0770-2a4c-4a18-9da3-7b4c25cdbd97</AccountID>
+      <ResourceID>761720be-8ffb-4eae-84a6-97509e51249f</ResourceID>
+      <Action>WordAutomationBG.ps1</Action>
+      <ActionDescription>Describe the step action</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

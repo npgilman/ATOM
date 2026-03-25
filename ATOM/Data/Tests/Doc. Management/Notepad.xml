@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>11adf377-bd3a-40ba-acb4-fe547dda5e5d</UUID>
+  <Metadata>
+    <Name>Notepad</Name>
+    <FileName>Notepad.xml</FileName>
+    <Description>Open Notepad, type PM Testing &lt;mmm&gt;, save as .txt, close Notepad. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:32:52.9531648-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Notepad Script</Name>
+      <AccountID>2fe37fbf-b08a-43fb-b962-c5ed8cf3453e</AccountID>
+      <ResourceID>4c31f8c6-5095-4be7-b06a-c3663cc8bb32</ResourceID>
+      <Action>NotepadAutomation.ps1</Action>
+      <ActionDescription>Open Notepad, type PM Testing &lt;mmm&gt;, save as .txt, close Notepad.</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

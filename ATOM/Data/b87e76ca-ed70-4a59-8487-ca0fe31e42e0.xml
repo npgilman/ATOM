@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<ReportData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ReportID>b87e76ca-ed70-4a59-8487-ca0fe31e42e0</ReportID>
+  <NumberOfTests>1</NumberOfTests>
+  <NumberOfPasses>1</NumberOfPasses>
+  <NumberOfFailures>0</NumberOfFailures>
+  <Duration>23619</Duration>
+  <TestResults>
+    <TestData>
+      <TestID>34323219-e16c-4a8f-8470-d055c43b370d</TestID>
+      <Name>Quick Excel</Name>
+      <Description>Run Excel test quicker and in background.</Description>
+      <Duration>23616</Duration>
+      <Success>true</Success>
+      <StartTime>2025-04-21T10:39:46.2112029-07:00</StartTime>
+      <StepResults>
+        <StepData>
+          <Action>ExcelAutomationBG.ps1</Action>
+          <OutputLogs>Excel file saved successfully.
+PDF file saved successfully.
+</OutputLogs>
+          <ErrorLogs />
+          <Success>true</Success>
+        </StepData>
+      </StepResults>
+    </TestData>
+  </TestResults>
+</ReportData>

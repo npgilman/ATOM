@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<ReportData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ReportID>206d245e-0129-4de8-a00f-c0b0d51c5730</ReportID>
+  <NumberOfTests>1</NumberOfTests>
+  <NumberOfPasses>1</NumberOfPasses>
+  <NumberOfFailures>0</NumberOfFailures>
+  <Duration>9114</Duration>
+  <TestResults>
+    <TestData>
+      <TestID>35cf81e0-5192-40e9-8398-44d96c1013cf</TestID>
+      <Name>params</Name>
+      <Description>Description</Description>
+      <Duration>9108</Duration>
+      <Success>true</Success>
+      <StartTime>2025-04-21T08:28:04.1425275-07:00</StartTime>
+      <StepResults>
+        <StepData>
+          <Action>LaunchApp.ps1</Action>
+          <OutputLogs>Word has been detected as an open window.
+</OutputLogs>
+          <ErrorLogs />
+          <Success>true</Success>
+        </StepData>
+      </StepResults>
+    </TestData>
+  </TestResults>
+</ReportData>

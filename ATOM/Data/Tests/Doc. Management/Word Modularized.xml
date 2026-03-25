@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>a158e371-e444-472c-a136-4c6f3abdc169</UUID>
+  <Metadata>
+    <Name>Word Modularized</Name>
+    <FileName>Word Modularized.xml</FileName>
+    <Description>Word script but in steps, without saving as PDF/RTF, only as .DOCX.</Description>
+    <VersionNumber>6</VersionNumber>
+    <DateCreated>2025-04-22T00:26:12.9556214-04:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Launch</Name>
+      <AccountID>2cf4a059-9170-4a2e-8579-26a2dd18f4b5</AccountID>
+      <ResourceID>fa8ccc40-28c5-4c2f-a1df-cdf6d520eef5</ResourceID>
+      <Action>LaunchApp.ps1</Action>
+      <ActionDescription>Launch word</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <VariableList Name="timeout" Value="10" />
+      <VariableList Name="delay" Value="400" />
+      <VariableList Name="appName" Value="word" />
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+    <Step>
+      <Name>Create Doc</Name>
+      <AccountID>cd993da0-8f6d-420f-a56f-8ca6af0a3512</AccountID>
+      <ResourceID>73befb99-7d5d-4c5d-96f2-0899d5444852</ResourceID>
+      <Action>NewDoc.ps1</Action>
+      <ActionDescription>create word doc</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <VariableList Name="timeout" Value="10" />
+      <VariableList Name="delay" Value="400" />
+      <VariableList Name="appName" Value="Word" />
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+    <Step>
+      <Name>Write</Name>
+      <AccountID>33bc3408-2970-4450-a6be-9b9913c915eb</AccountID>
+      <ResourceID>27983cfa-ce19-403f-8ef7-0ec78bcbcd0b</ResourceID>
+      <Action>PushKeys.ps1</Action>
+      <ActionDescription>write something</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <VariableList Name="timeout" Value="10" />
+      <VariableList Name="delay" Value="400" />
+      <VariableList Name="appName" Value="Word" />
+      <VariableList Name="text" Value="PM Testing Apr" />
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+    <Step>
+      <Name>Save</Name>
+      <AccountID>0d453f57-b40b-4697-a9c4-f4d740b96c47</AccountID>
+      <ResourceID>db8bb473-7d7e-450d-961d-5e3448a6739e</ResourceID>
+      <Action>FirstDocSave.ps1</Action>
+      <ActionDescription>Save as a .docx file</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <VariableList Name="timeout" Value="10" />
+      <VariableList Name="delay" Value="400" />
+      <VariableList Name="appName" Value="Word" />
+      <VariableList Name="filePath" Value="C:\Users\admadmin1\Downloads\Word 2xh2.docx" />
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+    <Step>
+      <Name>Close</Name>
+      <AccountID>25eeafe5-164e-4153-94c6-6bd18fe9d75f</AccountID>
+      <ResourceID>e839e7fd-c672-421e-a9f7-2141079a5181</ResourceID>
+      <Action>CloseApp.ps1</Action>
+      <ActionDescription>Close word</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <VariableList Name="save" Value="0" />
+      <VariableList Name="timeout" Value="10" />
+      <VariableList Name="delay" Value="400" />
+      <VariableList Name="appName" Value="Word" />
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

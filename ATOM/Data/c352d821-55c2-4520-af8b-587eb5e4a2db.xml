@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<ReportData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ReportID>c352d821-55c2-4520-af8b-587eb5e4a2db</ReportID>
+  <NumberOfTests>1</NumberOfTests>
+  <NumberOfPasses>1</NumberOfPasses>
+  <NumberOfFailures>0</NumberOfFailures>
+  <Duration>59965</Duration>
+  <TestResults>
+    <TestData>
+      <TestID>04c21933-1e23-49c6-b34f-a1a0d1f96f47</TestID>
+      <Name>LAPS</Name>
+      <Description>Using VWK02: Confirm msLAPS-EncryptedPassword exists, confirm encryption (in byte array), get plaintext LAPS password, login to vCenter and connect to VWK02, login with ufadmin and plaintext password, confirm successful login, logout of VWK02, login with base user, logout, disconnect, and close.</Description>
+      <Duration>59954</Duration>
+      <Success>true</Success>
+      <StartTime>2025-04-21T10:56:09.9905646-07:00</StartTime>
+      <StepResults>
+        <StepData>
+          <Action>LAPSAutomation.ps1</Action>
+          <OutputLogs>msLAPS-EncryptedPassword is present.
+The password is encrypted (stored as byte array).
+password is frI9&amp;0;17i#06i
+Found visible VMRC window: VMware Remote Console
+VMRC active.
+VMRC detected, signing in...
+Waiting for VM to load...
+VM loaded.
+</OutputLogs>
+          <ErrorLogs />
+          <Success>true</Success>
+        </StepData>
+      </StepResults>
+    </TestData>
+  </TestResults>
+</ReportData>

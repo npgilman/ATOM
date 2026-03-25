@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>34323219-e16c-4a8f-8470-d055c43b370d</UUID>
+  <Metadata>
+    <Name>Quick Excel</Name>
+    <FileName>Quick Excel.xml</FileName>
+    <Description>Run Excel test quicker and in background.</Description>
+    <VersionNumber>1</VersionNumber>
+    <DateCreated>2025-04-21T10:38:58.0952527-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>BG Excel</Name>
+      <AccountID>b93e2ccb-b456-43d3-8cc7-696b4c3f7a88</AccountID>
+      <ResourceID>f8d49e91-7d32-49e7-8fbd-dec35484b82e</ResourceID>
+      <Action>ExcelAutomationBG.ps1</Action>
+      <ActionDescription>Describe the step action</ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

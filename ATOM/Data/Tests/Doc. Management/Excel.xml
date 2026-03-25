@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<TestCase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <UUID>3c9b443d-cb46-4d04-b8df-df7887cf0b6f</UUID>
+  <Metadata>
+    <Name>Excel</Name>
+    <FileName>Excel.xml</FileName>
+    <Description>Open Excel, type PM Testing &lt;mmm&gt;, save as .xlsx, save as .pdf, close Excel. </Description>
+    <VersionNumber>2</VersionNumber>
+    <DateCreated>2025-04-21T10:32:11.8460409-07:00</DateCreated>
+    <LastModified>0001-01-01T00:00:00</LastModified>
+  </Metadata>
+  <Procedure>
+    <Step>
+      <Name>Run Excel Test</Name>
+      <AccountID>d3c9860c-c9fc-4196-a33d-ee5cc0f9738b</AccountID>
+      <ResourceID>5025abf8-ae01-4b10-ba5b-3c1fe06db639</ResourceID>
+      <Action>ExcelAutomation.ps1</Action>
+      <ActionDescription>Open Excel, type PM Testing &lt;mmm&gt;, save as .xlsx, save as .pdf, close Excel. </ActionDescription>
+      <ExpectedResult>true</ExpectedResult>
+      <FrameworkName>PowerShell</FrameworkName>
+    </Step>
+  </Procedure>
+</TestCase>

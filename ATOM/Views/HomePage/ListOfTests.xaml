@@ -1,0 +1,94 @@
+﻿<UserControl x:Class="ATOM.Views.HomePage.ListOfTests"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:theme="clr-namespace:ATOM.Theme" 
+             xmlns:local="clr-namespace:ATOM.Views.HomePage"
+             xmlns:datastructures="clr-namespace:ATOM.DataStructures"
+             mc:Ignorable="d"
+             Padding="15,0,20,0"
+             d:DesignHeight="450" d:DesignWidth="800">
+
+    <UserControl.Resources>
+        <theme:ToggleArrowConverter x:Key="ToggleArrowConverter" />
+
+    </UserControl.Resources>
+
+    <Grid>
+		<TextBlock Text="{Binding SelectedSummary}" FontWeight="SemiBold" Margin="5,0,15,0" Foreground="#B3B3B3" FontSize="12"/>
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel Margin="0,20,0,0">
+                <!-- Test Cases Binding -->
+                <ItemsControl ItemsSource="{Binding ActiveTab.TestCases}">
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate DataType="{x:Type datastructures:TestCase}">
+                            <!-- Expander for each Test Case -->
+                            <Expander IsExpanded="{Binding IsExpanded, Mode=TwoWay}" HorizontalAlignment="Stretch" Style="{StaticResource ExpanderStyle1}" Margin="0,0,0,5" Name="myExpander">
+                                <Expander.Header>
+                                    <Grid HorizontalAlignment="Stretch" Width="{Binding ElementName=myExpander, Path=ActualWidth}">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto"/>
+                                            <ColumnDefinition Width="*"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <!-- Checkbox -->
+                                        <CheckBox Grid.Column="0"   IsChecked ="{Binding IsSelected, Mode=TwoWay}" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,5,10,0" Grid.RowSpan="2" Style="{StaticResource CustomCheckBoxStyle}"/>
+
+                                        <!-- Test Case Container -->
+                                        <Border Grid.Column="1" Background="#555355" CornerRadius="20" Padding="10" Margin="0, 0, 10, 0"
+                                                Width="Auto" Height="Auto" Cursor="Hand">
+
+                                            <Grid>
+
+                                                <!-- Test Case Name Binding -->
+                                                <TextBlock Text="{Binding TestMetadata.Name}" VerticalAlignment="Center" 
+                                                           HorizontalAlignment="Left" FontSize="16" FontWeight="Medium" Margin="10,0,0,0" Foreground="White" />
+
+                                                <!-- Buttons -->
+                                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+													<Button Foreground="White" Background="Transparent" BorderBrush="Transparent"
+                                                            Command="{Binding DataContext.EditTestCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                                            CommandParameter="{Binding}">
+														<Image Source="pack://application:,,,/Resources/Icons/edit_icon.png" Width="20" Height="20"/>
+													</Button>
+													<Button Foreground="White" Background="Transparent" BorderBrush="Transparent"
+                                                            Command="{Binding DataContext.DeleteTestCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                                            CommandParameter="{Binding}">
+														<Image Source="pack://application:,,,/Resources/Icons/delete_icon.png" Width="20" Height="20"/>
+													</Button>
+                                                    <Button Width="20" Height="20" Foreground="White" Background="Transparent" BorderBrush="Transparent"
+															Command="{Binding DataContext.ToggleExpandCommand, RelativeSource={RelativeSource AncestorType=ItemsControl}}"
+                                                            CommandParameter="{Binding}">
+                                                        <!-- Button Content binding to show the arrow -->
+                                                        <Button.Content>
+                                                            <Binding Path="IsExpanded" RelativeSource="{RelativeSource AncestorType=Expander}" Converter="{StaticResource ToggleArrowConverter}"/>
+                                                        </Button.Content>
+                                                    </Button>
+
+                                                </StackPanel>
+                                            </Grid>
+                                        </Border>
+                                    </Grid>
+                                </Expander.Header>
+
+                                <!-- Test Steps Binding -->
+                                <StackPanel Margin="80,0,5,0">
+                                    <ItemsControl ItemsSource="{Binding TestSteps}">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate DataType="{x:Type datastructures:Step}">
+                                                <Border Background="#555355" CornerRadius="20" Padding="10" HorizontalAlignment="Stretch" Margin="0,5,0,0">
+                                                    <TextBlock Text="{Binding StepName}" Foreground="White" Margin="10,0,0,0"/>
+                                                </Border>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </StackPanel>
+                            </Expander>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</UserControl>
